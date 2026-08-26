@@ -1,0 +1,186 @@
+<div style="font-family: Arial, Helvetica, sans-serif; color: #222222; line-height: 1.65; width: 100%; max-width: none; margin: 0; font-size: 17px;">
+    <div style="background: #4B2383; color: #ffffff; padding: 32px 24px; text-align: center; border-radius: 18px; margin-bottom: 24px;">
+        <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 20px;">
+            <h1 style="font-size: 42px; margin: 0; color: #ffffff; line-height: 1.15;">What is Team-Based Learning?</h1>
+        </div>
+    </div>
+    <div style="background: #f7f4fb; padding: 24px 32px; border-radius: 16px; margin-bottom: 35px; border-left: 8px solid #4B2383;">
+        <p style="margin: 0;" data-pm-slice="0 0 []">Team-Based Learning, or TBL, is a structured form of active learning built around accountability, teamwork and applied problem-solving.</p>
+    </div>
+    <div id="quick-links" style="background: #ffffff; padding: 40px 50px; border-radius: 16px; margin-bottom: 40px; border: 2px solid #eeeeee;">
+        <h2 style="color: #4b2383; margin-top: 0px; font-size: 34px; text-align: center;">Quick links</h2>
+        <p style="text-align: center;">Use the links below to jump to the relevant section of this page.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; justify-content: center; align-items: center;"><a style="background: #FF7F3F; color: #ffffff; padding: 13px 20px; border-radius: 999px; text-decoration: none;" href="#tbl-cycle">The TBL Structure</a> <a style="background: #88C63B; color: #ffffff; padding: 13px 20px; border-radius: 999px; text-decoration: none;" href="#why-use-tbl">Why TBL?</a> <a style="background: #E6008D; color: #ffffff; padding: 13px 20px; border-radius: 999px; text-decoration: none;" href="#common-misconceptions">FAQs</a> <a style="background: #4B2383; color: #ffffff; padding: 13px 20px; border-radius: 999px; text-decoration: none;" href="#tbl-at-fbmh">TBL in FBMH</a> <a style="background: #63B5E7; color: #ffffff; padding: 13px 20px; border-radius: 999px; text-decoration: none;" href="#getting-started">Getting started</a></div>
+    </div>
+    <div id="tbl-cycle" style="background: #f7f4fb; padding: 40px 50px; border-radius: 16px; margin-bottom: 40px; border-left: 8px solid #FF7F3F;">
+        <h2 style="color: #4b2383; margin-top: 0; font-size: 34px;">The TBL Structure</h2>
+        <p>Every TBL session follows a clear sequence:</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 25px;">
+            <div style="flex: 1 1 220px; background: #ffffff; padding: 24px; border-radius: 14px; border-top: 8px solid #4B2383;">
+                <h3 style="color: #4b2383; margin-top: 0; font-size: 24px;">1. Pre-work</h3>
+                <p>Students complete pre-work ahead of the session. This could be reading, watching a video, attending lectures, working through a short resource... anything that ensures students come to the session prepared for the ILOs.</p>
+            </div>
+            <div style="flex: 1 1 220px; background: #ffffff; padding: 24px; border-radius: 14px; border-top: 8px solid #FF7F3F;">
+                <h3 style="color: #4b2383; margin-top: 0; font-size: 24px;">2. iRAT</h3>
+                <p>Students complete an individual Readiness Assurance Test (iRAT). This consists of approximately 10 multiple choice question.</p>
+                <p>The iRAT is done under exam-style conditions: students work individually, within a set amount of time, and without accessing notes, Google or other resources.</p>
+                <p>Students get no feedback at this stage, so they have to commit to their own answer before hearing from the team.</p>
+                <p>Students are asked not only what the correct answer is, but also how confident they are in that answer.</p>
+            </div>
+            <div style="flex: 1 1 220px; background: #ffffff; padding: 24px; border-radius: 14px; border-top: 8px solid #63B5E7;">
+                <h3 style="color: #4b2383; margin-top: 0; font-size: 24px;">3. tRAT</h3>
+                <p>Students then work in teams of ~six to complete the same MCQs again as a team in the Team Readiness Assurance Test (tRAT). They discuss each question, compare reasoning and agree a shared answer.</p>
+                <p>At this point, students can also see what their team members answered during the iRAT, ensuring each student is accountable to their team for their learning.</p>
+                <p>Students receive instant feedback and keep discussing/guessing until they get the correct answer.&nbsp;</p>
+                <p>&nbsp;</p>
+            </div>
+            <div style="flex: 1 1 220px; background: #ffffff; padding: 24px; border-radius: 14px; border-top: 8px solid #88C63B;">
+                <h3 style="color: #4b2383; margin-top: 0; font-size: 24px;">4. Application Exercises</h3>
+                <p>In the Application Exercises, teams apply their knowledge to more complex problems. The teams work simultaneously on the same significant problem and each team must come to a specific decision.</p>
+                <p>Application Exercises can take a variety of forms. Application Exercises used in FBMH include MCQs, matching exercises, case studies, escape rooms, top trumps ... the imagination is the limit :)</p>
+            </div>
+            <div style="flex: 1 1 220px; background: #ffffff; padding: 24px; border-radius: 14px; border-top: 8px solid #E6008D;">
+                <h3 style="color: #4b2383; margin-top: 0; font-size: 24px;">5. Peer Review</h3>
+                <p>Students complete regular peer review to help regulate teams and ensure teams are working well.</p>
+                <p>Peer review gives students a structured way to reflect on contribution, recognise good teamwork, and flag issues before they become embedded.</p>
+            </div>
+        </div>
+        <div style="background: #f5fbff; padding: 26px 30px; border-radius: 16px; margin-top: 30px; border-width: 2px 2px 2px 10px; border-style: solid; border-color: #d7eefb #d7eefb #d7eefb #63b5e7;">
+            <h3 style="color: #4b2383; margin: 0 0 12px 0; font-size: 28px;">Stable teams matter</h3>
+            <p style="margin-bottom: 0; font-size: 18px;">Students are formed into teams of around six, and those teams should stay together for a signifcant amount of time (at least one semester). This is important because TBL is not built around a one-off group discussion. Teams need time to learn how to work with one another, how to challenge each other constructively, and how to manage different levels of confidence, preparation, and contribution.</p>
+        </div>
+    </div>
+    <div id="why-use-tbl" style="background: #ffffff; padding: 40px 50px; border-radius: 16px; margin-bottom: 40px; border-left: 8px solid #88C63B;">
+        <h2 style="color: #4b2383; margin-top: 0; font-size: 34px;">Why TBL?</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 18px; margin-top: 25px;">
+            <div style="flex: 1 1 260px; background: #f7f4fb; padding: 24px; border-radius: 14px; border-top: 8px solid #4B2383;">
+                <h3 style="color: #4b2383; margin-top: 0; font-size: 24px;">It holds students accountable for preparation and contribution</h3>
+                <p>The iRAT gives students a clear reason to engage with preparatory material before the session. If they do not do the pre-reading, they are not just letting themselves down; they arrive less able to contribute to their team.</p>
+                <p>The tRAT then makes that preparation visible in a supportive way. Students can see what others thought, explain their own reasoning, and learn from the discussion.</p>
+            </div>
+            <div style="flex: 1 1 260px; background: #f5fbff; padding: 24px; border-radius: 14px; border-top: 8px solid #63B5E7;">
+                <h3 style="color: #4b2383; margin-top: 0; font-size: 24px;">It builds skills AI cannot replace</h3>
+                <p>In the age of AI, this matters. TBL asks students to listen, communicate, challenge, negotiate, work as a team and make decisions with other people.</p>
+                <p>These are human skills as much as academic ones, and they cannot simply be outsourced to a chatbot.</p>
+            </div>
+            <div style="flex: 1 1 260px; background: #f2faec; padding: 24px; border-radius: 14px; border-top: 8px solid #88C63B;">
+                <h3 style="color: #4b2383; margin-top: 0; font-size: 24px;">It scales active learning</h3>
+                <p>TBL can work in small cohorts, but it is also particularly useful when you need structured active learning at scale.</p>
+                <p>With the right design, large groups of students can work through the same structured sequence at the same time, while still actively discussing and applying knowledge.</p>
+            </div>
+            <div style="flex: 1 1 260px; background: #fff4dd; padding: 24px; border-radius: 14px; border-top: 8px solid #FF7F3F;">
+                <h3 style="color: #4b2383; margin-top: 0; font-size: 24px;">It gives students a reason to be on campus</h3>
+                <p>Active learning gives students a reason to be in the room. Why do students need to come in and sit and listen to something they could watch as a recording later?</p>
+                <p>TBL cannot be podcasted. The value is in the live discussion, the team decision-making, and the chance to compare and refine thinking with other people.</p>
+            </div>
+        </div>
+    </div>
+    <div id="common-misconceptions" style="background: #ffffff; padding: 40px 50px; border-radius: 16px; margin-bottom: 40px; border-left: 8px solid #E6008D;">
+        <h2 style="color: #4b2383; margin-top: 0; font-size: 34px;">Frequently asked questions</h2>
+        <details style="background: #f5fbff; padding: 22px; border-radius: 12px; border-left: 6px solid #63B5E7; margin: 18px 0;">
+            <summary style="cursor: pointer; color: #4b2383;">How do students perceive TBL?</summary>
+            <p>Overall perceptions are extremely positive with the majority of students across three different programmes (Biochemistry, SBS; Medicine, SMS; Dentistry, SMS) agreeing that TBL is well organised, that they are satisfied with their TBL experiences, that TBL helps them identify gaps in their knowledge, and that TBL is excellent.</p>
+            <div style="background: #ffffff; padding: 20px; border-radius: 14px; margin-top: 20px; text-align: center;"><img style="max-width: 100%; height: auto; border-radius: 10px;" src="https://canvas.manchester.ac.uk/courses/91210/files/16240115/preview" alt="Student perceptions of TBL" data-api-endpoint="https://canvas.manchester.ac.uk/api/v1/courses/91210/files/16240115" data-api-returntype="File" /></div>
+        </details>
+        <details style="background: #fff4dd; padding: 22px; border-radius: 12px; border-left: 6px solid #FF7F3F; margin: 18px 0;">
+            <summary style="cursor: pointer; color: #4b2383;">&ldquo;Do you have resources I can share with students?&rdquo;</summary>
+            <p>Please also feel free to adapt any material from this page and share it with your students. Connor has also created a short student-facing introduction to TBL that explains the process. This can be shared with students before their first TBL session, particularly if they are new to the format or may be unsure about what will be expected of them.</p>
+            <p><a style="background: #FF7F3F; color: #ffffff; padding: 13px 20px; border-radius: 999px; text-decoration: none;" href="https://www.dropbox.com/scl/fi/u0p1m7ix8ia4xeie68dzd/tbl-induction-video-student-version.mp4?rlkey=8f9ahxz6mnat5s0bznaeva43m&amp;st=2fml1lpp&amp;e=1&amp;dl=0" target="_blank" rel="noopener">Access the student introduction to TBL video</a></p>
+        </details>
+        <details style="background: #f7f4fb; padding: 22px; border-radius: 12px; border-left: 6px solid #4B2383; margin: 18px 0;">
+            <summary style="cursor: pointer; color: #4b2383;">&ldquo;Isn&rsquo;t TBL just group work?&rdquo;</summary>
+            <p>No. It is easy to mistake TBL for group work because students sit in teams and work collaboratively. But the structure is very different from a traditional group project.</p>
+            <p>In many group projects, students can divide up the task, work separately, and then stitch their contributions together at the end. This can lead to uneven contribution, freeloading, and students feeling that the final output does not reflect their own learning.</p>
+            <p>TBL works differently. Students are expected to prepare individually, commit to their own answer, and then work as a team to reach a single shared decision. The team cannot simply divide the task up and avoid the discussion. They have to reason together.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 18px; margin-top: 25px;">
+                <div style="flex: 1 1 320px; background: #fff4dd; padding: 24px; border-radius: 14px; border-left: 6px solid #FF7F3F;">
+                    <h3 style="color: #4b2383; margin-top: 0; font-size: 24px;">Traditional group work can become...</h3>
+                    <ul>
+                        <li>divided tasks;</li>
+                        <li>uneven contribution;</li>
+                        <li>students working separately;</li>
+                        <li>one person taking over;</li>
+                        <li>limited shared reasoning.</li>
+                    </ul>
+                </div>
+                <div style="flex: 1 1 320px; background: #f2faec; padding: 24px; border-radius: 14px; border-left: 6px solid #88C63B;">
+                    <h3 style="color: #4b2383; margin-top: 0; font-size: 24px;">TBL is designed to create...</h3>
+                    <ul>
+                        <li>individual accountability;</li>
+                        <li>team accountability;</li>
+                        <li>structured discussion;</li>
+                        <li>collaborative reasoning;</li>
+                        <li>one collective team decision.</li>
+                    </ul>
+                </div>
+            </div>
+        </details>
+        <details style="background: #f5fbff; padding: 22px; border-radius: 12px; border-left: 6px solid #63B5E7; margin: 18px 0;">
+            <summary style="cursor: pointer; color: #4b2383;">&ldquo;Does TBL remove the role of the teacher?&rdquo;</summary>
+            <p>No. It changes the role of the teacher. In TBL, staff are not simply delivering content from the front of the room. The role is to design the learning sequence, create meaningful questions, support team discussion, and help students make sense of difficult points.</p>
+            <p>During the session, staff may clarify instructions, respond to common misconceptions, facilitate whole-room discussion, and help students understand why one answer or approach is stronger than another.</p>
+        </details>
+        <details style="background: #fff4dd; padding: 22px; border-radius: 12px; border-left: 6px solid #FF7F3F; margin: 18px 0;">
+            <summary style="cursor: pointer; color: #4b2383;">&ldquo;When does TBL work best?&rdquo;</summary>
+            <p>TBL works best when students need to do something with knowledge, not just hear about it. It is not intended to replace lectures. It is particularly useful when there are concepts students find difficult to apply, decisions they need to justify, or misconceptions that only become visible when students start explaining their reasoning.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 18px; margin-top: 25px;">
+                <div style="flex: 1 1 360px; background: #ffffff; padding: 24px; border-radius: 14px; border-left: 6px solid #88C63B;">
+                    <h3 style="color: #4b2383; margin-top: 0; font-size: 24px;">TBL is a good fit when you want students to:</h3>
+                    <ul>
+                        <li>prepare before class;</li>
+                        <li>apply knowledge to problems;</li>
+                        <li>discuss competing answers;</li>
+                        <li>make decisions as a team;</li>
+                        <li>explain and defend their reasoning.</li>
+                    </ul>
+                </div>
+                <div style="flex: 1 1 360px; background: #ffffff; padding: 24px; border-radius: 14px; border-left: 6px solid #FF7F3F;">
+                    <h3 style="color: #4b2383; margin-top: 0; font-size: 24px;">TBL may need rethinking if:</h3>
+                    <ul>
+                        <li>the task is mainly content delivery;</li>
+                        <li>the questions only test simple recall;</li>
+                        <li>students can complete the activity without discussion;</li>
+                        <li>the team task can be easily divided into separate pieces;</li>
+                        <li>there is no meaningful decision for the team to make.</li>
+                    </ul>
+                </div>
+            </div>
+        </details>
+        <details style="background: #f2faec; padding: 22px; border-radius: 12px; border-left: 6px solid #88C63B; margin: 18px 0;">
+            <summary style="cursor: pointer; color: #4b2383;">&ldquo;My students won&rsquo;t feel confident speaking in front of the room.&rdquo;</summary>
+            <p>TBL does not require every student to speak in front of the whole room. Most of the important discussion happens within the team.</p>
+            <p>Students can contribute by explaining their reasoning to teammates, asking questions, challenging an answer, or helping the team reach a decision. Whole-room discussion can be facilitated in different ways and does not have to rely on putting individual students on the spot.</p>
+        </details>
+        <details style="background: #f7f4fb; padding: 22px; border-radius: 12px; border-left: 6px solid #4B2383; margin: 18px 0;">
+            <summary style="cursor: pointer; color: #4b2383;">&ldquo;Is TBL inclusive for students with DASS requirements?&rdquo;</summary>
+            <p>TBL needs to be designed and supported carefully, but the structure can be helpful for many students. The session has clear stages, clear expectations, and repeated opportunities to test understanding before moving into application. Our research has found that DASS students perform equally as well as non-DASS students in TBL and 77.6% of students describe TBL as more inclusive than traditional assessments (n = 483).​</p>
+        </details>
+    </div>
+    <div id="tbl-at-fbmh" style="background: #f7f4fb; padding: 40px 50px; border-radius: 16px; margin-bottom: 40px; border-left: 8px solid #4B2383;">
+        <h2 style="color: #4b2383; margin-top: 0; font-size: 34px;">TBL in FBMH</h2>
+        <p>In 2026/2027, 3,600 unique students in FBMH will use TBL in their learning, representing a 350% increase from our initial pilot cohort of 800 students in 2023/2024.</p>
+        <p><img style="max-width: 100%; height: auto; border-radius: 10px;" src="https://canvas.manchester.ac.uk/courses/91210/files/16240138/preview" alt="image.png" data-api-endpoint="https://canvas.manchester.ac.uk/api/v1/courses/91210/files/16240138" data-api-returntype="File" /></p>
+        <p>TBL is now used in programmes across all three schools in FBMH and is a key pedagogy in Medicine, Dentistry, Biochemistry, Neuroscience, Nursing, Optometry, Audiology, Speech &amp; Language Therapy, Medical Microbiology, and Deaf Education,</p>
+        <p>Use the link below to access Case Studies on how TBL is used across different programmes and disciplines in FBMH</p>
+        <p><a style="background: #FF7F3F; color: #ffffff; padding: 13px 20px; border-radius: 999px; text-decoration: none;" href="https://elearning.bmh.manchester.ac.uk/tbl-hub/homepage/case-studies/" target="_blank" rel="noopener">View TBL Case Studies</a></p>
+    </div>
+    <div id="getting-started" style="background: #f5fbff; padding: 40px 50px; border-radius: 16px; margin-bottom: 40px; border-left: 8px solid #63B5E7;">
+        <h2 style="color: #4b2383; margin-top: 0; font-size: 34px;">How do I get started with TBL?</h2>
+        <p>If you are interested in using TBL, use the contacts below to get started.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 18px; margin-top: 25px;">
+            <div style="flex: 1 1 360px; background: #ffffff; padding: 25px; border-radius: 14px; border-left: 6px solid #4B2383;">
+                <h3 style="color: #4b2383; margin-top: 0; font-size: 25px;">SBS / SMS / Faculty teaching queries</h3>
+                <p style="margin-bottom: 0;"><strong>Lisa Donlan</strong><br /><a href="mailto:lisa.donlan@manchester.ac.uk" target="_blank" rel="noopener">lisa.donlan@manchester.ac.uk</a></p>
+            </div>
+            <div style="flex: 1 1 360px; background: #ffffff; padding: 25px; border-radius: 14px; border-left: 6px solid #63B5E7;">
+                <h3 style="color: #4b2383; margin-top: 0; font-size: 25px;">SHS queries</h3>
+                <p style="margin-bottom: 0;"><strong>Connor Allen</strong><br /><a href="mailto:connor.allen@manchester.ac.uk" target="_blank" rel="noopener">connor.allen@manchester.ac.uk</a></p>
+            </div>
+        </div>
+        <div style="background: #ffffff; padding: 22px; border-radius: 12px; border-left: 6px solid #FF7F3F; margin-top: 25px;">
+            <p style="margin: 0;"><strong>Queries outside FBMH or outside the University of Manchester:</strong> please contact Lisa Donlan in the first instance.</p>
+        </div>
+        <p style="margin-top: 25px;">Once you understand the basic structure of TBL, the next step is to look at how TBL is built and delivered in LAMS.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px;"><a style="background: #4B2383; color: #ffffff; padding: 13px 20px; border-radius: 999px; text-decoration: none;" href="#">Go to LAMS Training</a> <a style="background: #FF7F3F; color: #ffffff; padding: 13px 20px; border-radius: 999px; text-decoration: none;" href="https://elearning.bmh.manchester.ac.uk/tbl-hub/homepage/case-studies/" target="_blank" rel="noopener">View TBL Case Studies</a></div>
+    </div>
+</div>
